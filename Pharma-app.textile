@@ -5,3 +5,8 @@ POPIS FUNKCIONALNOSTI, v1.0.:
 
 Pharma app prototype:
 "Link":https://projects.invisionapp.com/prototype/ckke8ef3v0003x2010n3z44uy/play
+
+***
+
+Country flags:
+"Link":https://drive.google.com/file/d/1gtrOlKJqvL9efK6TYgHFjlBTdc9sNBqV/view?usp=sharing
